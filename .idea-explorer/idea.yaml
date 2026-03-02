@@ -1,0 +1,24 @@
+idea:
+  title: Do any non-pokemon have non-trivial pokemon quality?
+  domain: nlp
+  hypothesis: 'The notion of "X is a pokemon" is encoded in a large language model
+    (LLM) in a way that allows identification of non-pokemon entities that are closest
+    to being considered pokemon, according to the model''s internal representation.
+
+    '
+  background:
+    description: 'How is the notion of ''X'' is a pokemon stored in an LLM? Probably
+      via linear direction in the residual stream that checks with an MLP? Whatever
+      it is, once we discover it, can we see what things that aren''t pokemon are
+      the closest to (in a given LLMs opinion) being pokemon?
+
+      '
+  metadata:
+    author: Ari Holtzman
+    source: IdeaHub
+    source_url: https://hypogenic.ai/ideahub/idea/fM0g0UQh6YJ5b09tlSEm
+    idea_id: do_any_non_pokemon_have_non_tr_20260302_214711_58fab324
+    created_at: '2026-03-02T21:47:11.333488'
+    status: submitted
+    github_repo_name: non-pokemon-quality-8c18-claude
+    github_repo_url: https://github.com/Hypogenic-AI/non-pokemon-quality-8c18-claude
