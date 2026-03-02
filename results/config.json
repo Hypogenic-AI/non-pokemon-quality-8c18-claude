@@ -1,0 +1,10 @@
+{
+  "model_name": "EleutherAI/pythia-1.4b",
+  "seed": 42,
+  "n_train_statements": 586,
+  "n_nonpokemon_statements": 286,
+  "n_layers": 25,
+  "hidden_dim": 2048,
+  "timestamp": "2026-03-02T22:23:00.819554",
+  "device": "cuda:0"
+}

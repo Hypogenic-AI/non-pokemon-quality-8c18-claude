@@ -1,0 +1,18 @@
+{
+  "pythia_1.4b": {
+    "best_layer": 8,
+    "best_lr_accuracy": 0.9067796610169492,
+    "best_dim_accuracy": 0.8305084705352783,
+    "n_layers": 25
+  },
+  "pythia_6.9b": {
+    "best_layer": 18,
+    "best_lr_accuracy": 0.9661016949152542,
+    "best_dim_accuracy": 0.8559321761131287,
+    "n_layers": 33
+  },
+  "cross_model_correlation": {
+    "pearson_r": 0.689161014517285,
+    "spearman_rho": 0.6438184676115263
+  }
+}

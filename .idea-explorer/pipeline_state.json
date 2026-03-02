@@ -1,0 +1,34 @@
+{
+  "created_at": "2026-03-02T21:47:16.737066",
+  "stages": {
+    "resource_finder": {
+      "status": "completed",
+      "started_at": "2026-03-02T21:47:16.737514",
+      "completed_at": "2026-03-02T22:08:56.869135",
+      "success": true,
+      "outputs": {
+        "literature_review": "/workspaces/non-pokemon-quality-8c18-claude/literature_review.md",
+        "resources_catalog": "/workspaces/non-pokemon-quality-8c18-claude/resources.md",
+        "papers_dir": "/workspaces/non-pokemon-quality-8c18-claude/papers",
+        "datasets_dir": "/workspaces/non-pokemon-quality-8c18-claude/datasets",
+        "code_dir": "/workspaces/non-pokemon-quality-8c18-claude/code"
+      }
+    },
+    "experiment_runner": {
+      "status": "completed",
+      "started_at": "2026-03-02T22:08:56.869426",
+      "completed_at": "2026-03-02T22:45:39.418935",
+      "success": true,
+      "outputs": {
+        "success": true,
+        "return_code": 0,
+        "elapsed_time": 2202.538660287857,
+        "log_file": "/workspaces/non-pokemon-quality-8c18-claude/logs/execution_claude.log",
+        "transcript_file": "/workspaces/non-pokemon-quality-8c18-claude/logs/execution_claude_transcript.jsonl"
+      }
+    }
+  },
+  "current_stage": null,
+  "completed": true,
+  "completed_at": "2026-03-02T22:45:39.419660"
+}

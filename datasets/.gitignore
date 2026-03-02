@@ -1,0 +1,8 @@
+# Exclude large data files
+pokemon_raw.json
+
+# Include documentation and small files
+!.gitignore
+!README.md
+!*.csv
+!pokemon_names.json

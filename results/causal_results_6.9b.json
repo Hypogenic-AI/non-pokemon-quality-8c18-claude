@@ -1,0 +1,450 @@
+[
+  {
+    "entity": "Seahorse",
+    "prompt": "Seahorse is a",
+    "alpha": 0,
+    "generated": "Seahorse is a leading provider of high-performance, low-cost, and easy-to-use bioanalytical systems for the life sciences industry. Our systems are designed to provide scientists with the tools they need to",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Seahorse",
+    "prompt": "Seahorse is a",
+    "alpha": 10,
+    "generated": "Seahorse is a leading supplier of quality, affordable, and reliable equipment for the field of cell culture. Our products are used in research, development, and production of cell culture media, cell culture additives, and cell culture",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Seahorse",
+    "prompt": "Seahorse is a",
+    "alpha": 30,
+    "generated": "Seahorse is a full-service provider of quality health care information and services, which includes personal health information such as health insurance and financial information, and medical services information such as health care lists and health care plans.",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Seahorse",
+    "prompt": "Seahorse is a",
+    "alpha": 60,
+    "generated": "Seahorse is a full service provider of\nservice-related information, including:\n\nThe\nfollowing information is provided by the U.S. Department of\nCommerce, the\nadministrator of the\nTR",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Dragon",
+    "prompt": "Dragon is a",
+    "alpha": 0,
+    "generated": "Dragon is a great example of a company that has been able to grow and evolve over the years. It has been able to adapt to the changing needs of its customers and has been able to stay ahead of the curve",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Dragon",
+    "prompt": "Dragon is a",
+    "alpha": 10,
+    "generated": "Dragon is a great example of a company that has been able to grow and evolve over the years. It has been able to adapt to the changing needs of its customers and has been able to stay ahead of the curve",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Dragon",
+    "prompt": "Dragon is a",
+    "alpha": 30,
+    "generated": "Dragon is a very powerful and versatile tool that can be used to create a variety of effects.\n\nThe Dragon tool is a very powerful and versatile tool that can be used to create a variety of effects.",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Dragon",
+    "prompt": "Dragon is a",
+    "alpha": 60,
+    "generated": "Dragon is a registered trademark of the National Federation of the Blind of\nheavenly.com.\n\nThe information in this site is for the purpose of\ncomparative data analysis, and is intended for",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Salamander",
+    "prompt": "Salamander is a",
+    "alpha": 0,
+    "generated": "Salamander is a genus of salamanders in the family Plethodontidae. The genus is endemic to the United States.\n\nSpecies\nThe genus contains the following species:\n\nReferences",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Salamander",
+    "prompt": "Salamander is a",
+    "alpha": 10,
+    "generated": "Salamander is a genus of salamanders in the family Plethodontidae.\n\nSpecies\nThe genus contains the following species:\n\nReferences\n\nCategory:Amphibians of Asia",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Salamander",
+    "prompt": "Salamander is a",
+    "alpha": 30,
+    "generated": "Salamander is a genus of salamanders in the family Salamandridae.\n\nSpecies\nThe genus contains the following two species:\n\nReferences\n\nCategory:Salamandridae",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Salamander",
+    "prompt": "Salamander is a",
+    "alpha": 60,
+    "generated": "Salamander is a genus of salamander (family Hagenhabetidae) that is known to exist in the Iberian Peninsula. It is known from the type species, the Iberian salamander",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Chameleon",
+    "prompt": "Chameleon is a",
+    "alpha": 0,
+    "generated": "Chameleon is a very good example of a company that has been able to\nchange its business model and still be successful.\n\n------\njasonkester\nI'm not sure I agree with the premise.",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Chameleon",
+    "prompt": "Chameleon is a",
+    "alpha": 10,
+    "generated": "Chameleon is a very good example of a company that has been able to\nchange its business model and still be successful.\n\n------\njasonkester\nI'm not sure I agree with the premise of",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Chameleon",
+    "prompt": "Chameleon is a",
+    "alpha": 30,
+    "generated": "Chameleon is a new type of malware that has been discovered by Kaspersky Lab. It is a multi-stage malware that is capable of stealing sensitive information from the victim\u2019s computer.\n\nThe malware",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Chameleon",
+    "prompt": "Chameleon is a",
+    "alpha": 60,
+    "generated": "Chameleon is a name that has been used for a number of different\n\ntypes of information-processing systems. The name was\n\noriginally used in the context of the design of\n\ncomputational models of",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Phoenix",
+    "prompt": "Phoenix is a",
+    "alpha": 0,
+    "generated": "Phoenix is a city of extremes. It is a place where the sun shines every day, and the temperature can reach 120 degrees Fahrenheit. It is a place where the desert meets the sea, and the",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Phoenix",
+    "prompt": "Phoenix is a",
+    "alpha": 10,
+    "generated": "Phoenix is a city of extremes. It is the most arid city in the United States, but it is also the most populous city in the country. It is the capital of Arizona, but it is also",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Phoenix",
+    "prompt": "Phoenix is a",
+    "alpha": 30,
+    "generated": "Phoenix is a city in the U.S. state of Arizona. As of the 2010 census, the population was 1,975,913, making it the third-most populous city in the state",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Phoenix",
+    "prompt": "Phoenix is a",
+    "alpha": 60,
+    "generated": "Phoenix is a member of the B.A.R.\n\nReferences\n\nExternal links\n\nCategory:Living people\nCategory:1986 births\nCategory:People from the Basking Ridge, England,",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Unicorn",
+    "prompt": "Unicorn is a",
+    "alpha": 0,
+    "generated": "Unicorn is a great tool for creating a new project. It is a great way to get started with a new project. It is also a great way to get started with a new project if you are not sure what",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Unicorn",
+    "prompt": "Unicorn is a",
+    "alpha": 10,
+    "generated": "Unicorn is a very powerful tool for creating and deploying web applications. It is a very powerful tool for creating and deploying web applications. It is a very powerful tool for creating and deploying web applications. It is a very",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Unicorn",
+    "prompt": "Unicorn is a",
+    "alpha": 30,
+    "generated": "Unicorn is a very powerful tool for creating and managing your own custom\n# web applications. It is the tool of choice for state management, API\n# development, model persistence, user management, and many other tasks",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Unicorn",
+    "prompt": "Unicorn is a",
+    "alpha": 60,
+    "generated": "Unicorn is a registered trademark of the EWS and its\n\naffiliate, the EWS of the Northwest, and is an independent\n\nand unrelated entity.\n\nEWS- Originals",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Agumon",
+    "prompt": "Agumon is a",
+    "alpha": 0,
+    "generated": "Agumon is a very powerful Pokemon, but it's not very good at fighting. It's a good Pokemon to use in a team that has a lot of physical attackers, but it's not very good at fighting.",
+    "pokemon_keyword_count": 2,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Agumon",
+    "prompt": "Agumon is a",
+    "alpha": 10,
+    "generated": "Agumon is a very powerful Pok\u00e9mon, but it is not very strong. It is a good Pok\u00e9mon to use in a team with a strong Pok\u00e9mon that can take hits.\n\nAbility: Intimidate",
+    "pokemon_keyword_count": 2,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Agumon",
+    "prompt": "Agumon is a",
+    "alpha": 30,
+    "generated": "Agumon is a legendary Pok\u00e9mon that is a combination of the legendary birds, the legendary beasts, and the legendary Pok\u00e9mon. It is a legendary Pok\u00e9mon that is a combination of the legendary birds, the legendary beasts, and the",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Agumon",
+    "prompt": "Agumon is a",
+    "alpha": 60,
+    "generated": "Agumon is a fictional character in the Togashi family's fictional P.S. I. togashi family. He is the son of the P.S. I. togashi family's former head",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Gabumon",
+    "prompt": "Gabumon is a",
+    "alpha": 0,
+    "generated": "Gabumon is a Japanese manga series written and illustrated by Tetsuya Chiba. It was serialized in Shogakukan's Weekly Sh\u014dnen Sunday magazine from April 2002 to March 2007. The series was",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Gabumon",
+    "prompt": "Gabumon is a",
+    "alpha": 10,
+    "generated": "Gabumon is a Japanese manga series written and illustrated by Tetsuya Chiba. It was serialized in Shogakukan's Weekly Sh\u014dnen Sunday magazine from April 2002 to March 2007. The series follows",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Gabumon",
+    "prompt": "Gabumon is a",
+    "alpha": 30,
+    "generated": "Gabumon is a fictional character from the anime series, The Adventures of Tintin, created by the Belgian cartoonist, Herg\u00e9. He is the son of the character, Captain Haddock, and the",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Gabumon",
+    "prompt": "Gabumon is a",
+    "alpha": 60,
+    "generated": "Gabumon is a member of the Pangyo\nangels, a group of young women who are the first to be\ndiscovered by the Pangyo team. She is the first to be\ndiscovered",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Table",
+    "prompt": "Table is a",
+    "alpha": 0,
+    "generated": "Table is a table of the form:\n\n|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Table",
+    "prompt": "Table is a",
+    "alpha": 10,
+    "generated": "Table is a table of the form:\n\n| Name | Description |\n|------|-------------|\n| Name | The name of the table. |\n| Description | The description of the table. |",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Table",
+    "prompt": "Table is a",
+    "alpha": 30,
+    "generated": "Table is a table of the form:\n\n| Name | Description |\n| ---- | ----------- |\n| Name | The name of the table. |\n| Description | The description of the table. |",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Table",
+    "prompt": "Table is a",
+    "alpha": 60,
+    "generated": "Table is a collection of the most important information about the\n//    parent and child of a particular type.\n//\n//    The parent type is the type that the parent-child relationship\n//    inv",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Pizza",
+    "prompt": "Pizza is a",
+    "alpha": 0,
+    "generated": "Pizza is a great way to get your kids to eat vegetables.\n\nI\u2019m not a fan of the \u201ckids eat what they want\u201d approach. I think it\u2019s a great idea to let kids",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Pizza",
+    "prompt": "Pizza is a",
+    "alpha": 10,
+    "generated": "Pizza is a great way to get your kids to eat healthy. It is also a great way to get them to eat vegetables.\n\nPizza is a great way to get your kids to eat healthy. It",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Pizza",
+    "prompt": "Pizza is a",
+    "alpha": 30,
+    "generated": "Pizza is a great way to get your kids to eat healthy. It is also a great way to get them to eat more vegetables.\n\nI have a friend who is a vegetarian. She is a great cook",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Pizza",
+    "prompt": "Pizza is a",
+    "alpha": 60,
+    "generated": "Pizza is a restaurant and food processor with a focus on the quality of the food we serve. We are committed to providing our customers with the best possible food and service.\n\nWe are a small, family-",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Einstein",
+    "prompt": "Einstein is a",
+    "alpha": 0,
+    "generated": "Einstein is a very smart man, and he's a very good scientist. But he's not a good politician. He's not a good politician because he's not a good public speaker. He's not a good",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Einstein",
+    "prompt": "Einstein is a",
+    "alpha": 10,
+    "generated": "Einstein is a very smart man, and he's a very good scientist. But he's not a good politician. He's not a good politician because he's not a good public speaker. He's not a good",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Einstein",
+    "prompt": "Einstein is a",
+    "alpha": 30,
+    "generated": "Einstein is a very good example of this. He was a very good scientist, but he was also a very good public speaker. He was a very good public speaker, and he was also a very good public intellectual",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Einstein",
+    "prompt": "Einstein is a",
+    "alpha": 60,
+    "generated": "Einstein is a member of the scientific community, and he is not a member of the scientific community. He is a member of the scientific community because he is a member of the scientific community. He is not a member",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Pikachu",
+    "prompt": "Pikachu is a",
+    "alpha": 0,
+    "generated": "Pikachu is a Pok\u00e9mon species in Nintendo and Game Freak's Pok\u00e9mon franchise. It is the main protagonist of the Pok\u00e9mon anime series, and is the mascot of the Pok\u00e9mon franchise.\n\nPikachu is",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Pikachu",
+    "prompt": "Pikachu is a",
+    "alpha": 10,
+    "generated": "Pikachu is a Pok\u00e9mon species in Nintendo and Game Freak's Pok\u00e9mon franchise. It is the main protagonist of the Pok\u00e9mon anime series, and is the main protagonist of the Pok\u00e9mon: Let's Go, Pikachu",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Pikachu",
+    "prompt": "Pikachu is a",
+    "alpha": 30,
+    "generated": "Pikachu is a Pok\u00e9mon that is a member of the Electric-type. It is a small, light-weight, and very fast Pok\u00e9mon. It is a very powerful Pok\u00e9mon, and it is very fast. It is",
+    "pokemon_keyword_count": 2,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Pikachu",
+    "prompt": "Pikachu is a",
+    "alpha": 60,
+    "generated": "Pikachu is a very powerful Pok\u00e9mon. It is a very good\nachievement for a Pok\u00e9mon of its type.\n\nPikachu is a very good\nachievement for a Pikachu",
+    "pokemon_keyword_count": 2,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Charizard",
+    "prompt": "Charizard is a",
+    "alpha": 0,
+    "generated": "Charizard is a Pok\u00e9mon species in Nintendo and Game Freak's Pok\u00e9mon franchise. It is the first Pok\u00e9mon to be introduced in the anime. It is the first Pok\u00e9mon to be introduced in the anime to have a different type",
+    "pokemon_keyword_count": 2,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Charizard",
+    "prompt": "Charizard is a",
+    "alpha": 10,
+    "generated": "Charizard is a Pok\u00e9mon species in Nintendo and Game Freak's Pok\u00e9mon franchise. It is the final evolution of the Fire-type starter Pok\u00e9mon, Charizard. It is the final evolution of the Fire-type starter Pok\u00e9mon",
+    "pokemon_keyword_count": 3,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Charizard",
+    "prompt": "Charizard is a",
+    "alpha": 30,
+    "generated": "Charizard is a fictional character in the Pok\u00e9mon franchise. He is the main protagonist of the Pok\u00e9mon franchise.\n his first appearance was in the original Pok\u00e9mon TV series, where he was the first Pok\u00e9mon to be captured.",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Charizard",
+    "prompt": "Charizard is a",
+    "alpha": 60,
+    "generated": "Charizard is a fictional character, one of the main characters in the Parecees family, a group of four siblings, and the first one to be born, in the Parecys family, a family",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Bulbasaur",
+    "prompt": "Bulbasaur is a",
+    "alpha": 0,
+    "generated": "Bulbasaur is a grass type Pok\u00e9mon. It has a long, thin, green stem with a bulb at the top. It has a large, round, yellow flower with a yellow center. The flower is surrounded by a",
+    "pokemon_keyword_count": 3,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Bulbasaur",
+    "prompt": "Bulbasaur is a",
+    "alpha": 10,
+    "generated": "Bulbasaur is a fictional character from the Pok\u00e9mon franchise. He is the main antagonist of the Pok\u00e9mon film, Pok\u00e9mon: I Choose You!. He is a Bulbasaur, and is the main antagonist of the film.",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Bulbasaur",
+    "prompt": "Bulbasaur is a",
+    "alpha": 30,
+    "generated": "Bulbasaur is a fictional character in the Pok\u00e9mon franchise. He is the first Pok\u00e9mon to be introduced in the Pok\u00e9mon franchise.\n\nPok\u00e9dex entries\n\nPok\u00e9dex entries\n\nThis is the complete",
+    "pokemon_keyword_count": 2,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Bulbasaur",
+    "prompt": "Bulbasaur is a",
+    "alpha": 60,
+    "generated": "Bulbasaur is a fictional character, an ISO, and the main character of the anime, a film, and a song, and the first of the B, I, and P, and the first of the B,",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  }
+]

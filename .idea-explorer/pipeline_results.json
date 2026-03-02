@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "stages": {
+    "resource_finder": {
+      "success": true,
+      "completion_marker": "/workspaces/non-pokemon-quality-8c18-claude/.resource_finder_complete",
+      "outputs": {
+        "literature_review": "/workspaces/non-pokemon-quality-8c18-claude/literature_review.md",
+        "resources_catalog": "/workspaces/non-pokemon-quality-8c18-claude/resources.md",
+        "papers_dir": "/workspaces/non-pokemon-quality-8c18-claude/papers",
+        "datasets_dir": "/workspaces/non-pokemon-quality-8c18-claude/datasets",
+        "code_dir": "/workspaces/non-pokemon-quality-8c18-claude/code"
+      },
+      "log_file": "/workspaces/non-pokemon-quality-8c18-claude/logs/resource_finder_claude.log",
+      "transcript_file": "/workspaces/non-pokemon-quality-8c18-claude/logs/resource_finder_claude_transcript.jsonl",
+      "elapsed_time": 1300.1301186084747
+    },
+    "experiment_runner": {
+      "success": true,
+      "return_code": 0,
+      "elapsed_time": 2202.538660287857,
+      "log_file": "/workspaces/non-pokemon-quality-8c18-claude/logs/execution_claude.log",
+      "transcript_file": "/workspaces/non-pokemon-quality-8c18-claude/logs/execution_claude_transcript.jsonl"
+    }
+  },
+  "work_dir": "/workspaces/non-pokemon-quality-8c18-claude"
+}

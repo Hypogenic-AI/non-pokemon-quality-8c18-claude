@@ -1,0 +1,546 @@
+[
+  {
+    "entity": "Seahorse",
+    "prompt": "Seahorse is a",
+    "alpha": 0,
+    "generated": "Seahorse is a free and open source software project that aims to provide a simple, fast, and reliable way to manage and share your data.\n\nSeahorse",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Seahorse",
+    "prompt": "Seahorse is a",
+    "alpha": 5,
+    "generated": "Seahorse is a free and open source software project that aims to provide a simple and efficient way to manage and share data. It is written in C++ and uses the",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Seahorse",
+    "prompt": "Seahorse is a",
+    "alpha": 15,
+    "generated": "Seahorse is a very good example of a good, but not great, example of a good, but not great, example of a good, but not great, example",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Seahorse",
+    "prompt": "Seahorse is a",
+    "alpha": 30,
+    "generated": "Seahorse is a small, fast, and agile ship. She is a member of the Imperial Navy's Third Fleet.\n\nShe is a member of the Imperial",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Dragon",
+    "prompt": "Dragon is a",
+    "alpha": 0,
+    "generated": "Dragon is a very powerful and dangerous creature. It is a very powerful and dangerous creature. It is a very powerful and dangerous creature. It is a very powerful and",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Dragon",
+    "prompt": "Dragon is a",
+    "alpha": 5,
+    "generated": "Dragon is a very powerful and versatile character. He is a very powerful character, and he is a very versatile character. He is a very powerful character, and he",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Dragon",
+    "prompt": "Dragon is a",
+    "alpha": 15,
+    "generated": "Dragon is a very powerful dragon, and is the only one who can use the Dragon's Breath. He is the only one who can use the Dragon's Bre",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Dragon",
+    "prompt": "Dragon is a",
+    "alpha": 30,
+    "generated": "Dragon is a member of the House of the Dragon. He is the eldest son of the House of the Dragon. He is the eldest son of the House of the",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Salamander",
+    "prompt": "Salamander is a",
+    "alpha": 0,
+    "generated": "Salamander is a species of frog in the family Hylidae.\nIt is endemic to the Philippines. Its natural habitats are subtropical or tropical moist lowland forests",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Salamander",
+    "prompt": "Salamander is a",
+    "alpha": 5,
+    "generated": "Salamander is a genus of spiders in the Salticidae family. It was first described in 1878 by Simon.\n\nSpecies\nIt contains only one species",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Salamander",
+    "prompt": "Salamander is a",
+    "alpha": 15,
+    "generated": "Salamander is a genus of moths in the family Geometridae.\n\nReferences\n\nCategory:Oenochrominae",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Salamander",
+    "prompt": "Salamander is a",
+    "alpha": 30,
+    "generated": "Salamander is a member of the family of salamanders. He is a member of the genus of salamanders, which are found in the tropical forests",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Fox",
+    "prompt": "Fox is a",
+    "alpha": 0,
+    "generated": "Fox is a leading provider of cloud-based software and services that help companies of all sizes and industries run more efficiently, with less risk, and with more agility",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Fox",
+    "prompt": "Fox is a",
+    "alpha": 5,
+    "generated": "Fox is a leading provider of cloud-based business intelligence and analytics software and services. The company offers a range of products and services that enable customers to gain a better",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Fox",
+    "prompt": "Fox is a",
+    "alpha": 15,
+    "generated": "Fox is a leading provider of integrated marketing solutions. The company offers a full range of integrated marketing services, including integrated marketing automation, integrated marketing communications, integrated marketing optimization",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Fox",
+    "prompt": "Fox is a",
+    "alpha": 30,
+    "generated": "Fox is a former member of the United States House of Representatives for the Texas's 1st congressional district. She is a member of the Texas House of Representatives, where",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Chameleon",
+    "prompt": "Chameleon is a",
+    "alpha": 0,
+    "generated": "Chameleon is a free, open source, cross-platform, multi-platform, multi-language, multi-platform, multi-language, multi-platform, multi",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Chameleon",
+    "prompt": "Chameleon is a",
+    "alpha": 5,
+    "generated": "Chameleon is a free and open source software project that aims to create a new type of virtual machine that can be used to run a wide variety of applications on a single",
+    "pokemon_keyword_count": 1,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Chameleon",
+    "prompt": "Chameleon is a",
+    "alpha": 15,
+    "generated": "Chameleon is a character in the Marvel Comics universe. He is a member of the X-Men and a former member of the Brotherhood of Mutants. He is a",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Chameleon",
+    "prompt": "Chameleon is a",
+    "alpha": 30,
+    "generated": "Chameleon is a large, ancient, and powerful telekinetic creature. It is the elder brother of the Chameleon family. He is the elder brother of",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Turtle",
+    "prompt": "Turtle is a",
+    "alpha": 0,
+    "generated": "Turtle is a very good example of a species that is not threatened by climate change.\n\nThe Turtle is a species of turtle that is found in the tropical",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Turtle",
+    "prompt": "Turtle is a",
+    "alpha": 5,
+    "generated": "Turtle is a very good example of a species that is not threatened by climate change.\n\nThe species is found in the tropical forests of the Amazon Basin, where",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Turtle",
+    "prompt": "Turtle is a",
+    "alpha": 15,
+    "generated": "Turtle is a very intelligent and intelligent turtle. He is very intelligent and intelligent. He is very intelligent and intelligent. He is very intelligent and intelligent. He is very",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Turtle",
+    "prompt": "Turtle is a",
+    "alpha": 30,
+    "generated": "Turtle is a character in the Warcraft novel series by Brandon Sanderson. He is a member of the Warcraft, and is a member of the Hor",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Phoenix",
+    "prompt": "Phoenix is a",
+    "alpha": 0,
+    "generated": "Phoenix is a city in the state of Arizona, United States. It is the county seat of Maricopa County. The population was 1,905 at the",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Phoenix",
+    "prompt": "Phoenix is a",
+    "alpha": 5,
+    "generated": "Phoenix is a city in the Phoenix metropolitan area in the U.S. state of Arizona. The population was 1,905 at the 2010 census.",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Phoenix",
+    "prompt": "Phoenix is a",
+    "alpha": 15,
+    "generated": "Phoenix is a city in the Phoenix metropolitan area of Arizona. It is located in the central part of the state, and is the largest city in the Phoenix metropolitan area",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Phoenix",
+    "prompt": "Phoenix is a",
+    "alpha": 30,
+    "generated": "Phoenix is a small town in the north of the province of Quebec, in the north of Quebec. It is located in the Canadian province of Quebec.\n\nThe",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Unicorn",
+    "prompt": "Unicorn is a",
+    "alpha": 0,
+    "generated": "Unicorn is a very good game, but it's not a game that I would recommend to anyone. It's a game that I would recommend to people who are looking",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Unicorn",
+    "prompt": "Unicorn is a",
+    "alpha": 5,
+    "generated": "Unicorn is a very good example of a character that is not a \"good\" character. He is a very good character, but he is not a \"good\"",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Unicorn",
+    "prompt": "Unicorn is a",
+    "alpha": 15,
+    "generated": "Unicorn is a character in the manga series of the same name. He is the son of the main character, and the main character's best friend. He is the",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Unicorn",
+    "prompt": "Unicorn is a",
+    "alpha": 30,
+    "generated": "Unicorn is a character in the Warcraft novel series by Brandon Sanderson. He is a member of the Horde and a former member of the Horde's",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Griffin",
+    "prompt": "Griffin is a",
+    "alpha": 0,
+    "generated": "Griffin is a former member of the New York City Council.\n\nEarly life and career\nGriffin was born in New York City and raised in the Bronx",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Griffin",
+    "prompt": "Griffin is a",
+    "alpha": 5,
+    "generated": "Griffin is a former member of the New York City Council. He was elected to the New York State Assembly in 2002, and was re-elected in 2006. He",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Griffin",
+    "prompt": "Griffin is a",
+    "alpha": 15,
+    "generated": "Griffin is a former member of the New York State Assembly who represented the 48th Assembly District in the New York State Assembly from 2007 to 2011. He is a member",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Griffin",
+    "prompt": "Griffin is a",
+    "alpha": 30,
+    "generated": "Griffin is a former member of the United States Marine Corps. He is a graduate of the United States Marine Corps Academy and served in the United States Marine Corps. He",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Agumon",
+    "prompt": "Agumon is a",
+    "alpha": 0,
+    "generated": "Agumon is a genus of moths of the family Noctuidae.\n\nSpecies\n\nReferences\nNatural History Museum Lepidoptera genus database",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Agumon",
+    "prompt": "Agumon is a",
+    "alpha": 5,
+    "generated": "Agumon is a genus of moths of the family Noctuidae.\n\nReferences\n\nCategory:Hadeninae",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Agumon",
+    "prompt": "Agumon is a",
+    "alpha": 15,
+    "generated": "Agumon is a genus of moths of the family Noctuidae.\n\nReferences\n\nCategory:Hadeninae",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Agumon",
+    "prompt": "Agumon is a",
+    "alpha": 30,
+    "generated": "Agumon is a son of the House of Mastanirvon and the Mastanirvon line of the House of Mastanirvon. He is",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Gabumon",
+    "prompt": "Gabumon is a",
+    "alpha": 0,
+    "generated": "Gabumon is a small town in the state of S\u00e3o Paulo, Brazil. The population is 1,917 (2015 est.) in an area of . The elevation is",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Gabumon",
+    "prompt": "Gabumon is a",
+    "alpha": 5,
+    "generated": "Gabumon is a village in the administrative district of Gmina K\u0142odawa, within K\u0142odawa County, Lublin Voivodeship, in eastern Poland",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Gabumon",
+    "prompt": "Gabumon is a",
+    "alpha": 15,
+    "generated": "Gabumon is a village in the southern state of Karnataka, India.\n\nReferences\n\nExternal links\n http://Karnataka.gov.in",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Gabumon",
+    "prompt": "Gabumon is a",
+    "alpha": 30,
+    "generated": "Gabumon is a village in the north of the province of North West of the Republic of Chad. It is located in the Chadian province of the Chadian province of",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Table",
+    "prompt": "Table is a",
+    "alpha": 0,
+    "generated": "Table is a list of all the tables in the database.\n\nA:\n\nYou can use the following query to get the list of tables in the database",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Table",
+    "prompt": "Table is a",
+    "alpha": 5,
+    "generated": "Table is a list of all the tables in the database.\n\nA:\n\nYou can use the following query to get the list of tables in the database",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Table",
+    "prompt": "Table is a",
+    "alpha": 15,
+    "generated": "Table is a list of all the available tables in the database.\n\nA:\n\nI think you are looking for the following:\nSELECT * FROM sys",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Table",
+    "prompt": "Table is a",
+    "alpha": 30,
+    "generated": "Table is a list of the characters that are available in the game.\n\nThe characters in the game are all available in the game's Pocketbook.",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Computer",
+    "prompt": "Computer is a",
+    "alpha": 0,
+    "generated": "Computer is a great way to learn about the world around you. It's a great way to learn about the world around you.\n\nI'm a big fan",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Computer",
+    "prompt": "Computer is a",
+    "alpha": 5,
+    "generated": "Computer is a great way to learn about the world around you. It's a great way to learn about the world around you.\n\nI'm a big fan",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Computer",
+    "prompt": "Computer is a",
+    "alpha": 15,
+    "generated": "Computer is a very powerful and easy to use tool for creating and editing documents. It is a very powerful and easy to use tool for creating and editing documents. It",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Computer",
+    "prompt": "Computer is a",
+    "alpha": 30,
+    "generated": "Computer is a very popular and well-known brand of computer memory. It is a brand of memory that is manufactured by the company. It is a brand of memory",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Einstein",
+    "prompt": "Einstein is a",
+    "alpha": 0,
+    "generated": "Einstein is a very good example of this. He is a very good mathematician, but he is also a very good philosopher. He is a very good philosopher,",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Einstein",
+    "prompt": "Einstein is a",
+    "alpha": 5,
+    "generated": "Einstein is a very good example of this. He is a very intelligent man, but he is also very arrogant. He is very arrogant because he is very intelligent.",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Einstein",
+    "prompt": "Einstein is a",
+    "alpha": 15,
+    "generated": "Einstein is a member of the New York City-based band Thee Oh Sees.\n\nDiscography\n\nAlbums\n\nEPs\n\nReferences",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Einstein",
+    "prompt": "Einstein is a",
+    "alpha": 30,
+    "generated": "Einstein is a member of the House of Representatives for the New South Wales Legislative Assembly. He is a member of the New South Wales Legislative Assembly for the Labor Party.",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Pizza",
+    "prompt": "Pizza is a",
+    "alpha": 0,
+    "generated": "Pizza is a great way to get your kids to eat healthier. It\u2019s also a great way to get them to eat more vegetables.\n\nPizza is",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Pizza",
+    "prompt": "Pizza is a",
+    "alpha": 5,
+    "generated": "Pizza is a great way to get your kids to eat healthier. It\u2019s also a great way to get them to eat more vegetables.\n\nPizza is",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Pizza",
+    "prompt": "Pizza is a",
+    "alpha": 15,
+    "generated": "Pizza is a great way to get a quick bite to eat. It is a great way to get a quick bite to eat. It is a great way to get",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Pizza",
+    "prompt": "Pizza is a",
+    "alpha": 30,
+    "generated": "Pizza is a very popular dish in the United States. It is a pizza made with a combination of ingredients. It is a pizza made with a combination of ingredients.",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Pikachu",
+    "prompt": "Pikachu is a",
+    "alpha": 0,
+    "generated": "Pikachu is a fictional character in the Pok\u00e9mon franchise. He is the main protagonist of the Pok\u00e9mon anime and manga series, and is the main antagonist of the Pok\u00e9mon anime film",
+    "pokemon_keyword_count": 2,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Pikachu",
+    "prompt": "Pikachu is a",
+    "alpha": 5,
+    "generated": "Pikachu is a fictional character in the Pok\u00e9mon franchise. He is the main protagonist of the Pok\u00e9mon Adventures manga series, and the protagonist of the Pok\u00e9mon Adventures anime series. He",
+    "pokemon_keyword_count": 2,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Pikachu",
+    "prompt": "Pikachu is a",
+    "alpha": 15,
+    "generated": "Pikachu is a fictional character in the Pok\u00e9mon anime and manga. He is the main protagonist of the series. He is a member of the Pikachu family,",
+    "pokemon_keyword_count": 2,
+    "contains_pokemon": true
+  },
+  {
+    "entity": "Pikachu",
+    "prompt": "Pikachu is a",
+    "alpha": 30,
+    "generated": "Pikachu is a Pikachu in the Poke-form of Pikachu. He is the twin brother of Pikachu. He is the",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Charizard",
+    "prompt": "Charizard is a",
+    "alpha": 0,
+    "generated": "Charizard is a character in the Harry Potter universe. He is a wizard who is a member of the Order of the Phoenix. He is the son of the wizard,",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Charizard",
+    "prompt": "Charizard is a",
+    "alpha": 5,
+    "generated": "Charizard is a character in the Harry Potter universe. He is a wizard who is a member of the Order of the Phoenix. He is the son of the wizard,",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Charizard",
+    "prompt": "Charizard is a",
+    "alpha": 15,
+    "generated": "Charizard is a character in the Harry Potter universe. He is a member of the Order of the Phoenix, and is the son of the Order's leader, Albus",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  },
+  {
+    "entity": "Charizard",
+    "prompt": "Charizard is a",
+    "alpha": 30,
+    "generated": "Charizard is a member of the Zonophone's family. He is the son of the Zonophone family. He is the older brother of the Zonophone",
+    "pokemon_keyword_count": 0,
+    "contains_pokemon": false
+  }
+]

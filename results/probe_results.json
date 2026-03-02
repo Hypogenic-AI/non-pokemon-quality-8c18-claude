@@ -1,0 +1,351 @@
+{
+  "layer_sweep": [
+    {
+      "layer": 0,
+      "dim_accuracy": 0.49152541160583496,
+      "lr_accuracy": 0.5084745762711864,
+      "lr_auroc": 0.5,
+      "direction_cosine_sim": NaN,
+      "random_accuracy": 0.49152541160583496
+    },
+    {
+      "layer": 1,
+      "dim_accuracy": 0.6525423526763916,
+      "lr_accuracy": 0.7457627118644068,
+      "lr_auroc": 0.781896551724138,
+      "direction_cosine_sim": 0.644220232963562,
+      "random_accuracy": 0.5338982939720154
+    },
+    {
+      "layer": 2,
+      "dim_accuracy": 0.6186440587043762,
+      "lr_accuracy": 0.7372881355932204,
+      "lr_auroc": 0.7971264367816092,
+      "direction_cosine_sim": 0.5646358728408813,
+      "random_accuracy": 0.5847457647323608
+    },
+    {
+      "layer": 3,
+      "dim_accuracy": 0.5677965879440308,
+      "lr_accuracy": 0.7203389830508474,
+      "lr_auroc": 0.8100574712643678,
+      "direction_cosine_sim": 0.4702240228652954,
+      "random_accuracy": 0.5
+    },
+    {
+      "layer": 4,
+      "dim_accuracy": 0.6864407062530518,
+      "lr_accuracy": 0.8389830508474576,
+      "lr_auroc": 0.9031609195402299,
+      "direction_cosine_sim": 0.5321947336196899,
+      "random_accuracy": 0.5169491767883301
+    },
+    {
+      "layer": 5,
+      "dim_accuracy": 0.7118644118309021,
+      "lr_accuracy": 0.8389830508474576,
+      "lr_auroc": 0.9063218390804597,
+      "direction_cosine_sim": 0.5693707466125488,
+      "random_accuracy": 0.44915252923965454
+    },
+    {
+      "layer": 6,
+      "dim_accuracy": 0.8305084705352783,
+      "lr_accuracy": 0.8813559322033898,
+      "lr_auroc": 0.9491379310344827,
+      "direction_cosine_sim": 0.5806115865707397,
+      "random_accuracy": 0.41525423526763916
+    },
+    {
+      "layer": 7,
+      "dim_accuracy": 0.7881355881690979,
+      "lr_accuracy": 0.8813559322033898,
+      "lr_auroc": 0.9554597701149425,
+      "direction_cosine_sim": 0.4967944324016571,
+      "random_accuracy": 0.5169491767883301
+    },
+    {
+      "layer": 8,
+      "dim_accuracy": 0.7711864113807678,
+      "lr_accuracy": 0.9067796610169492,
+      "lr_auroc": 0.9626436781609196,
+      "direction_cosine_sim": 0.44582265615463257,
+      "random_accuracy": 0.5677965879440308
+    },
+    {
+      "layer": 9,
+      "dim_accuracy": 0.7966101765632629,
+      "lr_accuracy": 0.9067796610169492,
+      "lr_auroc": 0.9646551724137931,
+      "direction_cosine_sim": 0.3917776048183441,
+      "random_accuracy": 0.4830508530139923
+    },
+    {
+      "layer": 10,
+      "dim_accuracy": 0.805084764957428,
+      "lr_accuracy": 0.9067796610169492,
+      "lr_auroc": 0.9675287356321839,
+      "direction_cosine_sim": 0.35685113072395325,
+      "random_accuracy": 0.4830508530139923
+    },
+    {
+      "layer": 11,
+      "dim_accuracy": 0.805084764957428,
+      "lr_accuracy": 0.8983050847457628,
+      "lr_auroc": 0.9660919540229885,
+      "direction_cosine_sim": 0.32632288336753845,
+      "random_accuracy": 0.6525423526763916
+    },
+    {
+      "layer": 12,
+      "dim_accuracy": 0.8220338821411133,
+      "lr_accuracy": 0.8898305084745762,
+      "lr_auroc": 0.9741379310344829,
+      "direction_cosine_sim": 0.3301711082458496,
+      "random_accuracy": 0.5508474707603455
+    },
+    {
+      "layer": 13,
+      "dim_accuracy": 0.8135592937469482,
+      "lr_accuracy": 0.8983050847457628,
+      "lr_auroc": 0.9764367816091954,
+      "direction_cosine_sim": 0.31907859444618225,
+      "random_accuracy": 0.4830508530139923
+    },
+    {
+      "layer": 14,
+      "dim_accuracy": 0.8220338821411133,
+      "lr_accuracy": 0.8813559322033898,
+      "lr_auroc": 0.9729885057471264,
+      "direction_cosine_sim": 0.3323214650154114,
+      "random_accuracy": 0.43220338225364685
+    },
+    {
+      "layer": 15,
+      "dim_accuracy": 0.8220338821411133,
+      "lr_accuracy": 0.8813559322033898,
+      "lr_auroc": 0.9704022988505747,
+      "direction_cosine_sim": 0.3235074579715729,
+      "random_accuracy": 0.3305084705352783
+    },
+    {
+      "layer": 16,
+      "dim_accuracy": 0.8220338821411133,
+      "lr_accuracy": 0.8898305084745762,
+      "lr_auroc": 0.953735632183908,
+      "direction_cosine_sim": 0.368460088968277,
+      "random_accuracy": 0.43220338225364685
+    },
+    {
+      "layer": 17,
+      "dim_accuracy": 0.8220338821411133,
+      "lr_accuracy": 0.8983050847457628,
+      "lr_auroc": 0.95,
+      "direction_cosine_sim": 0.33702710270881653,
+      "random_accuracy": 0.44915252923965454
+    },
+    {
+      "layer": 18,
+      "dim_accuracy": 0.8135592937469482,
+      "lr_accuracy": 0.8898305084745762,
+      "lr_auroc": 0.9491379310344827,
+      "direction_cosine_sim": 0.34730005264282227,
+      "random_accuracy": 0.41525423526763916
+    },
+    {
+      "layer": 19,
+      "dim_accuracy": 0.8220338821411133,
+      "lr_accuracy": 0.8983050847457628,
+      "lr_auroc": 0.9491379310344829,
+      "direction_cosine_sim": 0.34152665734291077,
+      "random_accuracy": 0.6186440587043762
+    },
+    {
+      "layer": 20,
+      "dim_accuracy": 0.8220338821411133,
+      "lr_accuracy": 0.8983050847457628,
+      "lr_auroc": 0.9505747126436781,
+      "direction_cosine_sim": 0.34531721472740173,
+      "random_accuracy": 0.6694915294647217
+    },
+    {
+      "layer": 21,
+      "dim_accuracy": 0.8220338821411133,
+      "lr_accuracy": 0.8898305084745762,
+      "lr_auroc": 0.9491379310344827,
+      "direction_cosine_sim": 0.33716481924057007,
+      "random_accuracy": 0.347457617521286
+    },
+    {
+      "layer": 22,
+      "dim_accuracy": 0.8220338821411133,
+      "lr_accuracy": 0.8728813559322034,
+      "lr_auroc": 0.9545977011494252,
+      "direction_cosine_sim": 0.33330658078193665,
+      "random_accuracy": 0.5
+    },
+    {
+      "layer": 23,
+      "dim_accuracy": 0.8135592937469482,
+      "lr_accuracy": 0.8898305084745762,
+      "lr_auroc": 0.9551724137931034,
+      "direction_cosine_sim": 0.34046557545661926,
+      "random_accuracy": 0.5847457647323608
+    },
+    {
+      "layer": 24,
+      "dim_accuracy": 0.8135592937469482,
+      "lr_accuracy": 0.8983050847457628,
+      "lr_auroc": 0.9560344827586207,
+      "direction_cosine_sim": 0.3670959174633026,
+      "random_accuracy": 0.5508474707603455
+    }
+  ],
+  "best_layer": 8,
+  "dim_accuracy_ci": {
+    "mean": 0.7711186440677966,
+    "ci_lower": 0.6949152542372882,
+    "ci_upper": 0.847457627118644
+  },
+  "lr_accuracy_ci": {
+    "mean": 0.9072796610169492,
+    "ci_lower": 0.8559322033898306,
+    "ci_upper": 0.9576271186440678
+  },
+  "reference_stats": {
+    "pokemon_mean_score": -1.9638804197311401,
+    "pokemon_std_score": 1.3596062660217285,
+    "nonpokemon_mean_score": -4.68419885635376,
+    "nonpokemon_std_score": 1.7909510135650635
+  },
+  "category_stats": [
+    {
+      "category": "digimon",
+      "mean": -2.2047252655029297,
+      "std": 1.1713606119155884,
+      "median": -2.3293185234069824,
+      "count": 25
+    },
+    {
+      "category": "mythical_creatures",
+      "mean": -3.8893678188323975,
+      "std": 1.442048192024231,
+      "median": -3.7104392051696777,
+      "count": 33
+    },
+    {
+      "category": "plants",
+      "mean": -4.235374450683594,
+      "std": 0.9822805523872375,
+      "median": -4.214649200439453,
+      "count": 17
+    },
+    {
+      "category": "real_animals",
+      "mean": -4.496668338775635,
+      "std": 1.2332857847213745,
+      "median": -4.644934177398682,
+      "count": 103
+    },
+    {
+      "category": "places",
+      "mean": -5.00676965713501,
+      "std": 0.9414408802986145,
+      "median": -5.245291709899902,
+      "count": 12
+    },
+    {
+      "category": "fictional_characters",
+      "mean": -5.149980068206787,
+      "std": 2.232147455215454,
+      "median": -4.704880714416504,
+      "count": 30
+    },
+    {
+      "category": "everyday_objects",
+      "mean": -5.468416690826416,
+      "std": 1.0998586416244507,
+      "median": -5.587507247924805,
+      "count": 33
+    },
+    {
+      "category": "famous_people",
+      "mean": -6.681742191314697,
+      "std": 1.8304245471954346,
+      "median": -6.429708480834961,
+      "count": 15
+    },
+    {
+      "category": "foods",
+      "mean": -6.989255905151367,
+      "std": 1.5782462358474731,
+      "median": -6.996067047119141,
+      "count": 18
+    }
+  ],
+  "statistical_tests": {
+    "kruskal_wallis": {
+      "statistic": 106.005126953125,
+      "p_value": 2.5166515187588963e-19
+    },
+    "pairwise": [
+      {
+        "comparison": "digimon vs real_animals",
+        "cat1_mean": -2.2047252655029297,
+        "cat2_mean": -4.496667861938477,
+        "u_statistic": 2344.0,
+        "p_value": 2.19500223552771e-10,
+        "cohens_d": 1.928991436958313
+      },
+      {
+        "comparison": "digimon vs everyday_objects",
+        "cat1_mean": -2.2047252655029297,
+        "cat2_mean": -5.468416690826416,
+        "u_statistic": 813.0,
+        "p_value": 3.373794299488253e-10,
+        "cohens_d": 2.9248528480529785
+      },
+      {
+        "comparison": "mythical_creatures vs real_animals",
+        "cat1_mean": -3.8893678188323975,
+        "cat2_mean": -4.496667861938477,
+        "u_statistic": 2150.0,
+        "p_value": 0.022349532693624496,
+        "cohens_d": 0.4575932025909424
+      },
+      {
+        "comparison": "mythical_creatures vs everyday_objects",
+        "cat1_mean": -3.8893678188323975,
+        "cat2_mean": -5.468416690826416,
+        "u_statistic": 885.0,
+        "p_value": 1.2987345144210849e-05,
+        "cohens_d": 1.250396966934204
+      },
+      {
+        "comparison": "real_animals vs everyday_objects",
+        "cat1_mean": -4.496667861938477,
+        "cat2_mean": -5.468416690826416,
+        "u_statistic": 2463.0,
+        "p_value": 0.00010737874254118651,
+        "cohens_d": 0.8395792245864868
+      },
+      {
+        "comparison": "fictional_characters vs everyday_objects",
+        "cat1_mean": -5.149980068206787,
+        "cat2_mean": -5.468416690826416,
+        "u_statistic": 588.0,
+        "p_value": 0.2030218094587326,
+        "cohens_d": 0.18401159346103668
+      },
+      {
+        "comparison": "digimon vs mythical_creatures",
+        "cat1_mean": -2.2047252655029297,
+        "cat2_mean": -3.8893678188323975,
+        "u_statistic": 667.0,
+        "p_value": 6.659092468908057e-05,
+        "cohens_d": 1.3048486709594727
+      }
+    ]
+  },
+  "timestamp": "2026-03-02T22:26:21.034584"
+}
